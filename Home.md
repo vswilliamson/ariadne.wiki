@@ -1,3 +1,3 @@
-Welcome to the snpsearcher wiki!
+# **Welcome to the snpsearcher wiki!**
 
-Day One - Initial interface creation and selection of databases to be included.
+This tool can be used to document the function, biological location of variants identified through next generation sequencing. 
